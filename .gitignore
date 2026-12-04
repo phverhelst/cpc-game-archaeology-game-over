@@ -1,0 +1,9 @@
+# Your own copy of the game: never committed.
+original/
+*.dsk
+*.tap
+*.rom
+# Generated from the game: rebuilt locally, never committed.
+build/
+__pycache__/
+*.pyc
